@@ -1,0 +1,17 @@
+<svg width="426.233" height="644.16" viewBox="0 0 426.233 644.16" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="&#195;&#173;cone">
+<g id="Vector">
+<use xlink:href="#stroke0_0_7" fill="#CFA765"/>
+<use xlink:href="#stroke0_0_7" fill="url(#paint0_radial_0_7)" fill-opacity="0.37"/>
+</g>
+<path id="Vector_2" d="M425.236 0H4.85297V101.005C4.85297 197.304 32.901 294.46 122.38 344.208C155.02 362.351 191.757 371.806 225.298 388.216C250.24 400.417 274.393 417.66 289.115 441.678C304.828 467.318 306.764 500.476 306.764 529.784L51.0706 542.168L0.790047 641.814L425.236 644.16V543.156C425.236 490.954 418.708 448.026 405.675 414.351C386.811 366.741 354.913 326.537 309.938 301.145C283.128 286.018 253.436 276.901 225.028 265.106C196.597 253.31 168.504 238.071 149.393 213.962C126.725 185.374 123.348 149.627 123.348 114.376L370.022 112.91L425.259 0H425.236Z" fill="#CFA765"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_7" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(213.086 320.983) rotate(111.407) scale(192.023 127.494)">
+<stop stop-color="#402D0F"/>
+<stop offset="0.307692" stop-color="#402D0F" stop-opacity="0.76"/>
+<stop offset="1" stop-color="#CFA765"/>
+</radialGradient>
+<path id="stroke0_0_7" d="M21.6134 77.7063L276.33 98.8097L0 641.966H105.922L426.233 0H27.708L21.6134 77.7063Z"/>
+</defs>
+</svg>

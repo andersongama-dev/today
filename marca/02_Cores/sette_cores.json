@@ -1,0 +1,10 @@
+{
+  "noite":   {"hex": "#0A1316", "rgb": [10, 19, 22],    "uso": "Fundo de tudo"},
+  "represa": {"hex": "#1D3A3E", "rgb": [29, 58, 62],    "uso": "Planos e camadas"},
+  "mata":    {"hex": "#2F4A36", "rgb": [47, 74, 54],    "uso": "Verde profundo"},
+  "musgo":   {"hex": "#7A8A62", "rgb": [122, 138, 98],  "uso": "Apoio e folhagem"},
+  "ouro":    {"hex": "#CFA765", "rgb": [207, 167, 101], "uso": "Logo, linhas e números"},
+  "aurora":  {"hex": "#E7B087", "rgb": [231, 176, 135], "uso": "O sol nascendo"},
+  "nevoa":   {"hex": "#ECE6D8", "rgb": [236, 230, 216], "uso": "Texto e versão clara"},
+  "degrade": ["#0A1316 0%", "#1D3A3E 21%", "#2F4A36 36%", "#7A8A62 50%", "#CFA765 65%", "#E7B087 80%", "#ECE6D8 100%"]
+}
