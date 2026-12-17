@@ -1,27 +1,22 @@
 import Marquee from "react-fast-marquee";
-import { Sparkle, ArrowRight } from "lucide-react";
+
 export function FaixaEvento() {
   return (
-    <article className="w-full bg-nevoa text-noite py-8 overflow-hidden select-none">
-      {" "}
+    <article className="w-full bg-mata text-nevoa py-6 md:py-8 overflow-hidden select-none border-y-2 border-ouro">
       <Marquee autoFill speed={60} pauseOnHover={false}>
-        {" "}
-        <div className="flex items-center gap-4 mx-2 text-lg md:text-xl font-semibold tracking-wide">
-          {" "}
-          <span>77 HORAS</span>{" "}
-          <Sparkle className="w-4 h-4 fill-current shrink-0" />{" "}
-          <span>4 DIAS</span>{" "}
-          <Sparkle className="w-4 h-4 fill-current shrink-0" />{" "}
-          <span>GUARAPIRANGA</span>{" "}
-          <Sparkle className="w-4 h-4 fill-current shrink-0" />{" "}
-          <span className="flex items-center gap-2">
-            {" "}
-            30.12 <ArrowRight className="w-5 h-5 stroke-[2.5] shrink-0" />{" "}
-            02.01{" "}
-          </span>{" "}
-          <Sparkle className="w-4 h-4 fill-current shrink-0" />{" "}
-        </div>{" "}
-      </Marquee>{" "}
+        <div className="flex items-center gap-6 mx-4 text-sm sm:text-base md:text-lg font-medium tracking-[0.14em] uppercase">
+          <span>77 HORAS DE MÚSICA</span>
+          <span className="text-ouro text-xl">◇</span>
+          <span>4 DIAS DE FESTIVAL</span>
+          <span className="text-ouro text-xl">◇</span>
+          <span>REPRESA DE GUARAPIRANGA</span>
+          <span className="text-ouro text-xl">◇</span>
+          <span>30.12.2026 → 02.01.2027</span>
+          <span className="text-ouro text-xl">◇</span>
+          <span>RÉVEILLON</span>
+          <span className="text-ouro text-xl">◇</span>
+        </div>
+      </Marquee>
     </article>
   );
 }

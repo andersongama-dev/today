@@ -1,29 +1,32 @@
+
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Asimovian, Jost } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const asimovian = Asimovian({
+  variable: "--font-asimovian",
   subsets: ["latin"],
+  weight: "400",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const jost = Jost({
+  variable: "--font-jost",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
   title: "SETTE",
-  description: "77 HORAS DE MÚSICA",
+  description: "77 HORAS DE MÚSICA NA REPRESA DE GUARAPIRANGA",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="pt-BR"
+      className={`${asimovian.variable} ${jost.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-(--color-noite)">
+      <body className="min-h-full flex flex-col bg-noite font-(family-name:--font-jost)">
         {children}
       </body>
     </html>

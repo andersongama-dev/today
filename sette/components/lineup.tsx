@@ -74,15 +74,17 @@ function ArtistaDestaque({ artista }: { artista: string }) {
   const y = useTransform(scrollYProgress, [0, 1], [45, 0]);
   const blur = useTransform(scrollYProgress, [0, 1], [6, 0]);
 
+  const filter = useTransform(blur, (value) => `blur(${value}px)`);
+
   return (
     <motion.h3
       ref={ref}
       style={{
         opacity,
         y,
-        filter: useTransform(blur, (value) => `blur(${value}px)`),
+        filter,
       }}
-      className="text-4xl sm:text-6xl lg:text-7xl xl:text-7xl text-nevoa leading-none"
+      className="font-(family-name:--font-asimovian) text-4xl sm:text-6xl lg:text-7xl xl:text-7xl text-nevoa leading-none uppercase"
     >
       {artista}
     </motion.h3>
@@ -101,26 +103,28 @@ export default function Lineup() {
   const y = useTransform(scrollYProgress, [0, 1], [30, 0]);
 
   return (
-    <section id="line-up" className="w-full mt-20 md:mt-32">
+    <section id="line-up" className="w-full mt-20 md:mt-32 bg-noite">
       <article className="max-w-360 w-full mx-auto px-6">
-        <h2 className="text-5xl sm:text-7xl lg:text-8xl xl:text-9xl text-nevoa font-black leading-none">
+        <h2 className="font-(family-name:--font-asimovian) text-5xl sm:text-7xl lg:text-8xl xl:text-9xl text-ouro leading-none uppercase">
           LINE-UP
         </h2>
       </article>
 
-      <article className="max-w-360 w-full mx-auto px-6 border-b-2 border-nevoa">
-        <div className="border-b border-nevoa/50 py-8 flex flex-col gap-4">
+      <article className="max-w-360 w-full mx-auto px-6 border-b-2 border-ouro">
+        <div className="border-b border-ouro/50 py-8 flex flex-col gap-4">
           {destaques.map((artista) => (
             <ArtistaDestaque key={artista} artista={artista} />
           ))}
         </div>
 
         <motion.div ref={artistasRef} style={{ opacity, y }} className="py-8">
-          <p className="font-bold text-sm sm:text-base text-nevoa/50 leading-relaxed">
+          <p className="font-medium text-sm sm:text-base text-nevoa/60 leading-relaxed tracking-wide">
             {artistas.map((artista, index) => (
               <span key={artista}>
                 {artista}
-                {index !== artistas.length - 1 && " · "}
+                {index !== artistas.length - 1 && (
+                  <span className="text-ouro px-1">·</span>
+                )}
               </span>
             ))}
           </p>

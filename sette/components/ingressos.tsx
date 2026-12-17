@@ -69,15 +69,7 @@ function IngressoCardAnimado({
   );
 
   return (
-    <motion.div
-      ref={ref}
-      style={{
-        y,
-        opacity,
-        rotate,
-      }}
-      className="min-w-0"
-    >
+    <motion.div ref={ref} style={{ y, opacity, rotate }} className="min-w-0">
       <IngressoCard ingresso={ingresso} index={index} atual={atual} />
     </motion.div>
   );
@@ -96,7 +88,7 @@ export default function Ingressos() {
   const titleOpacity = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
-    <section id="ingressos" className="w-full">
+    <section id="ingressos" className="w-full bg-noite">
       <article className="max-w-360 w-full mx-auto px-6 py-20 sm:py-28 lg:py-32">
         <div className="w-full flex flex-col gap-4 sm:flex-row sm:justify-between sm:items-end">
           <motion.h2
@@ -105,18 +97,18 @@ export default function Ingressos() {
               x: titleX,
               opacity: titleOpacity,
             }}
-            className="text-5xl sm:text-7xl lg:text-8xl xl:text-9xl text-nevoa font-black leading-none"
+            className="font-(family-name:--font-asimovian) text-5xl sm:text-7xl lg:text-8xl xl:text-9xl text-ouro leading-none uppercase"
           >
             INGRESSOS
           </motion.h2>
 
-          <p className="text-sm sm:text-base text-nevoa/50 font-bold tracking-wide">
+          <p className="text-sm sm:text-base text-nevoa/60 font-light tracking-wide">
             Meia-entrada com documento na{" "}
             <span className="sm:block">entrada, conforme a lei.</span>
           </p>
         </div>
 
-        <div className="mt-10 sm:mt-14 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-4 sm:gap-0 sm:border-y-2 md:border-r-2 sm:border-l-2 border-nevoa">
+        <div className="mt-10 sm:mt-14 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-4 sm:gap-0 sm:border-y-2 md:border-r-2 sm:border-l-2 border-ouro">
           {ingressos.map((ingresso, index) => (
             <IngressoCardAnimado
               key={ingresso.titulo}
@@ -129,7 +121,7 @@ export default function Ingressos() {
       </article>
 
       <div className="max-w-360 mx-auto px-6">
-        <div className="border-b-2 border-nevoa" />
+        <div className="border-b-2 border-ouro" />
       </div>
     </section>
   );

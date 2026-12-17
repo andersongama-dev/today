@@ -47,46 +47,53 @@ const titleVariants = {
 
 export default function Hero() {
   return (
-    <section className="w-full">
+    <section className="w-full bg-noite">
       <article className="w-full">
         <div className="max-w-360 w-full mx-auto px-6 flex flex-col md:flex-row justify-between min-h-auto md:h-200">
           <motion.div
             variants={containerVariants}
             initial="hidden"
             animate="visible"
-            className="border-r-0 md:border-r-2 border-b-2 md:border-b-0 border-nevoa w-full md:w-[60%] flex flex-col justify-center gap-4 pr-0 md:pr-8 py-12 md:py-0"
+            className="border-r-0 md:border-r-2 border-b-2 md:border-b-0 border-ouro w-full md:w-[60%] flex flex-col justify-center gap-4 pr-0 md:pr-8 py-12 md:py-0"
           >
             <motion.p
               variants={itemVariants}
-              className="text-nevoa/50 font-semibold tracking-widest"
+              className="text-ouro font-medium text-sm sm:text-base tracking-[0.22em] uppercase"
             >
-              DM7 APRESENTA 18+
+              DM7 APRESENTA
             </motion.p>
 
-            <motion.h1
-              variants={titleVariants}
-              className="w-full text-[clamp(6rem,18vw,17rem)] md:text-[clamp(10rem,18vw,17rem)] leading-[0.7] text-nevoa font-black tracking-[-0.11em] whitespace-nowrap origin-left"
-            >
-              SE
-              <span className="inline-block ml-[0.02em]">
-                T<span className="relative left-[-0.02em]">T</span>
-              </span>
-              E
-            </motion.h1>
+            <motion.div variants={titleVariants} className="w-full origin-left">
+              <Image
+                src="/logo-sette.png"
+                alt="SE77E"
+                width={900}
+                height={300}
+                priority
+                className="w-full h-auto object-contain object-left"
+              />
+            </motion.div>
 
-            <motion.h3
+            <motion.h2
               variants={itemVariants}
-              className="text-3xl sm:text-4xl md:text-5xl text-nevoa"
+              className="text-ouro text-2xl sm:text-3xl md:text-4xl font-normal tracking-[0.14em] uppercase"
             >
-              77 HORAS DE MÚSICA
-            </motion.h3>
+              RÉVEILLON
+            </motion.h2>
 
-            <motion.h5
+            <motion.p
               variants={itemVariants}
-              className="text-nevoa/80 font-bold text-sm sm:text-base"
+              className="text-nevoa/80 text-sm sm:text-base font-light tracking-wide"
             >
-              30.12.2026 → 02.01.2027 · REPRESA DE GUARAPIRANGA, SP
-            </motion.h5>
+              77 HORAS DE MÚSICA NA REPRESA DE GUARAPIRANGA
+            </motion.p>
+
+            <motion.p
+              variants={itemVariants}
+              className="text-nevoa/60 text-xs sm:text-sm font-medium tracking-widest"
+            >
+              30.12.2026 → 02.01.2027 · SÃO PAULO, SP · 18+
+            </motion.p>
 
             <motion.div
               variants={itemVariants}
@@ -94,14 +101,14 @@ export default function Hero() {
             >
               <a
                 href="https://exemplo.com/ingressos?evento=sette-2026&ingresso=passaporte&lote=2"
-                className="text-center text-noite bg-nevoa py-4 px-6 font-bold cursor-pointer hover:bg-transparent hover:text-nevoa border-2 border-nevoa transition-colors duration-300 active:scale-95"
+                className=" text-center text-noite bg-ouro py-4 px-6 font-semibold tracking-wide cursor-pointer hover:bg-transparent hover:text-ouro border-2 border-ouro transition-colors duration-300 active:scale-95"
               >
                 COMPRAR · 2º LOTE R$ 690
               </a>
 
               <a
                 href="#form"
-                className="text-center text-nevoa bg-noite py-4 px-6 font-bold cursor-pointer border-2 border-nevoa hover:bg-nevoa hover:text-noite transition-colors duration-300 active:scale-95"
+                className="text-center text-nevoa bg-transparent py-4 px-6 font-semibold tracking-wide cursor-pointer border-2 border-ouro hover:bg-ouro hover:text-noite transition-colors duration-300 active:scale-95"
               >
                 AVISE-ME DO PRÓXIMO LOTE
               </a>
@@ -134,6 +141,7 @@ export default function Hero() {
                 fill
                 sizes="(max-width: 768px) 100vw, 40vw"
                 className="object-cover object-center"
+                priority
               />
             </motion.div>
           </motion.div>
